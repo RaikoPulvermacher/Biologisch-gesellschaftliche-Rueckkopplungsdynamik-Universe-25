@@ -35,3 +35,8 @@ Vorläufige Befundkandidaten, keine abgeschlossene Evidenzbewertung.
 - Humanforschung: soziale Belastung und hormonelle Regulation als zu prüfender Mechanismus.
 
 Für jeden Befund erfassen: Population, Stichprobe, Design, Effektgröße, Unsicherheit, Replikation, Störvariablen und Übertragbarkeit. Kein Befund gilt allein als Bestätigung des Gesamtmodells.
+
+
+## Weitere Quellenprüfung
+- R06 [Wingfield et al. 1990](https://doi.org/10.1086/285134): N↔S: zeitliche Androgenvariation, soziale Reize und Brutpflege bei Vögeln; Abstract.
+- R07 [Oliveira 2009](https://doi.org/10.1093/icb/icp055): N↔S: hormonelle Verhaltensplastizität; bibliografischer Datensatz, ergänzt durch Oliveira 2014 https://pmc.ncbi.nlm.nih.gov/articles/PMC4105629/; ursprünglicher Volltext offen.
