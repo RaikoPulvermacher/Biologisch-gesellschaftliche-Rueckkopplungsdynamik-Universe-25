@@ -4,7 +4,6 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 
 | ID | Modellbereich | Quelle | Befund / Einordnung | Herkunft |
 |---|---|---|---|---|
-| Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 
 [Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
 
@@ -37,3 +36,8 @@ R12, R16, R20, R26: Quellenprüfung anhand Katalog/Abstract/Textauszug; zwei Dub
 
 
 Vier Einträge eingeordnet; R14 Dublette. PMID 42836921 am 28.11.2026 direkt aufgerufen, keine bibliografischen Angaben abrufbar, Suchanfrage ohne passenden Treffer. Nicht als Evidenz verwenden; offen.
+
+
+## Abschluss der Ersteinstufung
+Hiadlovská et al. (2026), [PMID 42836921](https://pubmed.ncbi.nlm.nih.gov/42836921/), DOI [10.1007/s10886-026-01768-6](https://doi.org/10.1007/s10886-026-01768-6). PubMed-Abstract am 28.11.2026 über Suchindex verifiziert; direkter Seitenabruf unvollständig. Zwei Hausmausunterarten, wiederholte Messungen: frühe soziale Exposition erhöht Testosteron- und Corticosteronmetaboliten; männliche Tiere zeigen Abnahme innerhalb 24 h nach erneuter Isolation. Unter stabilen sozialen Bedingungen keine Assoziation dieser Metaboliten mit aktueller Reproduktion. Pro soziale endokrine Plastizität, differenzierend hinsichtlich Richtung und Reproduktion. Kein direkter Dichte- oder Identitätstest; Volltext offen.
+Alle ursprünglichen offenen Registereinträge eingeordnet; Volltextprüfung und Dublettenbereinigung bleiben offen.
