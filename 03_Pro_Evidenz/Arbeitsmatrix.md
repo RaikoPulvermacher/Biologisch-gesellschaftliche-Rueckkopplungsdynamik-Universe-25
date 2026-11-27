@@ -55,3 +55,7 @@ Für jeden Befund erfassen: Population, Stichprobe, Design, Effektgröße, Unsic
 ## Quellenprüfung: Zeitverzögerungen, Institutionen und Rollen
 - R16 [Moynihan et al. 2015](https://doi.org/10.1093/jopart/muu009): Verlagsabstract und Originaleinleitung geprüft: Lern-, Erfüllungs-, psychologische Kosten; politische Verteilung von Belastung; Dublette Institutionenvergleich.
 - R26 [Vaucher et al. 2014](https://doi.org/10.1371/journal.pone.0092425): Originalabstract, lokale GPER-1-Regulation der Testosteronproduktion; keine klinische skrotale Estradiolprüfung; Dublette Endokrinologievergleich.
+
+
+## Letzte Quellenrunde
+- [Vasey & VanderLaan 2010](https://doi.org/10.1007/s10508-008-9404-3): PubMed-Abstract: unabhängige größere Stichprobe; höhere berichtete Verwandtenfürsorge auch gegenüber kinderlosen Männern. Dublette: online 2008, Heft 2010. Keine bewiesene evolutionäre Anpassung.
