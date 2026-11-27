@@ -83,3 +83,7 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 ## Letzte Quellenrunde
 - [Nakata et al. 2018](https://doi.org/10.3389/fnbeh.2018.00245): Originalresultate: ERβ-Knockout reduzierte agonistisches Verhalten, prosoziales Verhalten ohne signifikanten Unterschied. Keine Gleichsetzung mit Estradiolgabe.
 - [Besnier & Alexeyeff 2014](https://doi.org/10.21313/hawaii/9780824838829.003.0001): Einleitungsabstract und Inhaltsverzeichnis: kulturelle Rollen zwischen Macht und Marginalisierung; Volltext offen.
+
+
+## Letzter offener Eintrag
+Hiadlovská et al. (2026), [PMID 42836921](https://pubmed.ncbi.nlm.nih.gov/42836921/), DOI [10.1007/s10886-026-01768-6](https://doi.org/10.1007/s10886-026-01768-6). PubMed-Abstract am 28.11.2026 über Suchindex verifiziert; direkter Seitenabruf unvollständig. Zwei Hausmausunterarten, wiederholte Messungen: frühe soziale Exposition erhöht Testosteron- und Corticosteronmetaboliten; männliche Tiere zeigen Abnahme innerhalb 24 h nach erneuter Isolation. Unter stabilen sozialen Bedingungen keine Assoziation dieser Metaboliten mit aktueller Reproduktion. Pro soziale endokrine Plastizität, differenzierend hinsichtlich Richtung und Reproduktion. Kein direkter Dichte- oder Identitätstest; Volltext offen.
