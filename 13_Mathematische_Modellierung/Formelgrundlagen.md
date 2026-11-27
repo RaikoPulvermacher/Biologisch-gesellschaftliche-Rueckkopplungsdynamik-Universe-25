@@ -36,3 +36,8 @@ $$\dot K=\alpha_{KF}F+\alpha_{KB}B+\alpha_{KV}V-\delta_K K$$
 Die Größen sind als Abweichungen von einem Referenzzustand interpretierbar. Koeffizienten sind ungeschätzt; ihre Vorzeichen und mögliche Nullwerte sind empirisch zu prüfen. Das kontinuierliche Modell ist eine neue Modellhypothese, keine exakte Umformung der diskreten Bestandsbilanz. Biologische und soziale Kopplungen werden nach Operationalisierung ergänzt. Stabilität des linearen Systems kann anhand der Eigenwerte seiner Koeffizientenmatrix untersucht werden.
 
 Lizenz: PORL v1.0.
+
+
+## Literaturgestützte Erweiterung (vorläufig)
+C(t): subjektives Crowding, getrennt von P (Stokols R02). M als Vektor aus Sensitivität, Effizienz und Bias (Fleming & Lau R25); individuelle Messung ist nicht gleich gesellschaftliche Steuerungsfähigkeit. R: religiös-kulturelle Normierung; I: gesellschaftliche Integration.
+A(t): kumulierte Belastung, motiviert durch McEwen R04. Modellvorschlag: dA/dt = q(C,B,N,t) - δ_A A, mit q ≥ 0 und δ_A ≥ 0; nicht aus der Quelle übernommene oder geschätzte Gleichung. P,N,S,R,F,V,B,K,I,M,C,A können als Zustandsblöcke X zusammengeführt werden: dX/dt = Φ(X,t). Scheffer R21 motiviert Untersuchung von Autokorrelation und Erholungsraten nahe geeigneten Bifurkationen; keine pauschale Krisenprognose. Flavell R24 motiviert Trennung von Selbsteinschätzung und Leistung. Parameter, Messskalen und Wirkungsrichtungen offen.
