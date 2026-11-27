@@ -4,11 +4,7 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 
 | ID | Modellbereich | Quelle | Befund / Einordnung | Herkunft |
 |---|---|---|---|---|
-| Östrogenrezeptoren und Sozialverhalten | offen | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ · Rezeptorspezifische Effekte | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| Korpaisarn und Safer (2019) | offen | https://doi.org/10.1016/j.ecl.2019.01.002 · Entwicklungsbiologie geschlechtlicher Identität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R13 | offen | Besnier & Alexeyeff (2014), Gender on the Edge · Pazifische Geschlechtervielfalt | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R14 | offen | Vasey & VanderLaan (2010), Avuncular tendencies and the evolution of male androphilia in Samoan fa'afafine · Verwandtenfürsorge; keine Gleichsetzung von Identität und Orientierung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 
 [Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
 
@@ -38,3 +34,6 @@ Drei Einträge anhand Originaltext/Abstract geprüft; siehe Differenzierende Evi
 
 
 R12, R16, R20, R26: Quellenprüfung anhand Katalog/Abstract/Textauszug; zwei Dubletten. Prüftiefe in Matrizen.
+
+
+Vier Einträge eingeordnet; R14 Dublette. PMID 42836921 am 28.11.2026 direkt aufgerufen, keine bibliografischen Angaben abrufbar, Suchanfrage ohne passenden Treffer. Nicht als Evidenz verwenden; offen.
