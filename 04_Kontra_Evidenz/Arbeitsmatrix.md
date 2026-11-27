@@ -1,3 +1,22 @@
+# Gegenbefunde
+
+Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quellen- oder Volltextprüfung. Pro/Kontra beziehen sich auf konkrete Teilmechanismen, nicht auf die Gesamtthese. Gemischte Befunde werden separat geführt. IDs bezeichnen Registereinträge, nicht zwingend einzigartige Publikationen; abweichende Identifikatoren können Dubletten enthalten.
+
+| ID | Modellbereich | Quelle | Befund / Einordnung | Herkunft |
+|---|---|---|---|---|
+| Universe25-04 | P,N,S | Ramsden & Adams (2009), [Escaping the laboratory](https://eprints.lse.ac.uk/59888/) | Historische Auswertung uneinheitlicher Humanbefunde und Kritik an direkter Übertragung.; Kontra universelle Übertragbarkeit; Sekundärquelle, Originalstudien nachverfolgen. | [Detail](../02_Literaturrecherche/Universe25_Evidenzvergleich.md) |
+| Universe25-05 | P,N,S | [Beyond carrying capacity: A system dynamics reinterpretation of Calhoun’s Universe 25 experiment (2026)](https://www.sciencedirect.com/science/article/pii/S0304380026004084) | Systemdynamische Neuinterpretation, Dichte allein begründet keine zwangsläufige Konfliktentwicklung.; Direkt relevantes konkurrierendes Modell; Volltext, Autoren, DOI und Gleichungen noch prüfen. | [Detail](../02_Literaturrecherche/Universe25_Evidenzvergleich.md) |
+| Anthropologie-03 | S,I | [VanderLaan & Vasey 2013](https://doi.org/10.1007/s10508-012-0039-z) | 204 Fa'afafine und 272 Männer; Unterschied verschwindet bei Kontrolle älterer Schwestern.; Kontra einfache gruppenspezifische Erklärung; Familienstruktur als Moderator. | [Detail](../02_Literaturrecherche/Anthropologie_Evidenzvergleich.md) |
+| Anthropologie-04 | S,I | [Vasey & VanderLaan 2012, Japan](https://doi.org/10.1007/s10508-011-9763-z) | Kein erhöhter Fürsorgewert bei androphilen Männern gegenüber gynephilen Männern.; Kontra kulturübergreifende Verallgemeinerung; nicht exakt dieselbe Geschlechtskategorie. | [Detail](../02_Literaturrecherche/Anthropologie_Evidenzvergleich.md) |
+| Anthropologie-06 | S,I | [Relationship status 2011](https://doi.org/10.1111/j.1475-6811.2011.01364.x) | Vergleichbare romantische/sexuelle Beziehungsbeteiligung trotz Fürsorgeunterschieden.; Kontra Erklärung durch geringere Beziehungsbeteiligung allein. | [Detail](../02_Literaturrecherche/Anthropologie_Evidenzvergleich.md) |
+| Institutionen-04 | F,V,B,M | [Kaufmann et al. 2022](https://doi.org/10.1177/0020852320966037) | Transparenzexperiment, kein signifikanter Effekt auf wahrgenommenen Formalismus.; Kontra Transparenz als alleinige Gegensteuerung. | [Detail](../02_Literaturrecherche/Institutionen_Evidenzvergleich.md) |
+| Kulturgeschichte-05 | R,I,S,F | [Peled 2016](https://doi.org/10.5615/neareastarch.79.3.0158) | Alternative Deutung der gala als nichthegemoniale Männlichkeit. Kontra automatische Einordnung als eigenständiges Geschlecht. | [Detail](../02_Literaturrecherche/Kulturgeschichte_Evidenzvergleich.md) |
+| Kulturgeschichte-21 | R,I,S,F | China: Sommer 2020, https://doi.org/10.1017/9781316340592.012 | Qing-Recht priorisiert konfuzianische Familienrollen; alternative institutionelle Normierungsursache. | [Detail](../02_Literaturrecherche/Kulturgeschichte_Evidenzvergleich.md) |
+
+[Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
+
+## Bisherige methodische Notizen
+
 # Gegenbefunde und alternative Erklärungen
 
 - Universe 25 ist ein künstliches, geschlossenes Habitat; menschliche Mobilität, Technik und Institutionen unterscheiden sich grundlegend.
