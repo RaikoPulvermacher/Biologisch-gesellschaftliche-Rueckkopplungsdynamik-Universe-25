@@ -4,9 +4,6 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 
 | ID | Modellbereich | Quelle | Befund / Einordnung | Herkunft |
 |---|---|---|---|---|
-| Calhoun (1973), Death Squared | offen | https://doi.org/10.1177/003591577306600202 · Versuchsbedingungen, Verhaltensgruppen, Diskussion zu endokrinen Messungen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| de Catanzaro (1987) | offen | https://pubmed.ncbi.nlm.nih.gov/3675516/ · Gruppenhaltung und Sexualverhalten | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| Williamson et al. | offen | https://doi.org/10.1016/j.physbeh.2016.12.038 · Hierarchie, Testosteron und Corticosteron | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Östrogenrezeptoren und Sozialverhalten | offen | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ · Rezeptorspezifische Effekte | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Korpaisarn und Safer (2019) | offen | https://doi.org/10.1016/j.ecl.2019.01.002 · Entwicklungsbiologie geschlechtlicher Identität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
@@ -39,3 +36,6 @@ Verschoben: R18, R17, R15, R11, R09; jeweilige Prüftiefe in Evidenzmatrizen.
 
 
 Verschoben: R10, R19, R23, R27, R28; Prüftiefe in Matrizen.
+
+
+Drei Einträge anhand Originaltext/Abstract geprüft; siehe Differenzierende Evidenz. Zwei bereits anderweitig erfasste Publikationen.
