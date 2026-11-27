@@ -44,3 +44,7 @@ Aktiv nach Nullbefunden, Replikationsproblemen und widersprechenden Humanstudien
 
 ## Quellenprüfung: institutionelle und entwicklungsbiologische Mechanismen
 - R15 [Ostrom 1990](https://www.ostrom.indiana.edu/courses-teaching/teaching-tools/ostrom-design/index.html): F,I: robuste selbstorganisierte Institutionen bei Gemeingütern; institutionelle Zusammenfassung, Buchvolltext offen.
+
+
+## Letzte Quellenrunde
+- [Korpaisarn & Safer 2019](https://pubmed.ncbi.nlm.nih.gov/31027542/): Reviewabstract: biologische und pränatale Faktoren; keine Daten für externe Entstehungsursache der Identität. Kein direkter Dichteversuch.
