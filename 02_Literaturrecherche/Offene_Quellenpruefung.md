@@ -10,7 +10,6 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | Östrogenrezeptoren und Sozialverhalten | offen | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ · Rezeptorspezifische Effekte | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Korpaisarn und Safer (2019) | offen | https://doi.org/10.1016/j.ecl.2019.01.002 · Entwicklungsbiologie geschlechtlicher Identität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R04 | offen | McEwen (1998), Protective and damaging effects of stress mediators · Allostase und Belastung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R06 | offen | Wingfield et al. (1990), The challenge hypothesis · Hormon-Verhaltens-Feedback | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R07 | offen | Oliveira (2009), Social behavior in context: hormonal modulation of behavioral plasticity · soziale hormonelle Plastizität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R08 | offen | Hines (2011), Gender development and the human brain · Entwicklungsbiologische Alternativen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
@@ -26,10 +25,8 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | R18 | offen | Merton (1940), Bureaucratic structure and personality · institutionelle Dysfunktion | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R19 | offen | March & Simon (1958), Organizations · begrenzte Rationalität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R20 | offen | Sterman (2000), Business Dynamics · Feedback und Simulation | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R21 | offen | Scheffer et al. (2009), Early-warning signals for critical transitions · Kipppunkte, methodisch | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R22 | offen | May (1972), Will a large complex system be stable? · Stabilität, Modellannahmen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R23 | offen | Holland (1992), Complex adaptive systems · Systemgrundlagen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R24 | offen | Flavell (1979), Metacognition and cognitive monitoring · individuelle Metakognition | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R26 | offen | Vaucher et al. (2014), Estradiol/GPER-1 and testicular steroidogenesis · lokale hormonelle Regulation | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R27 | offen | Iyer et al. (2017), Pharmacokinetics of testosterone cream applied to scrotal skin · Applikationsort, keine direkte Estradiol-Evidenz | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R28 | offen | Koniaris et al. (2018), Network analysis in the legal domain · tatsächliche Rechtsvernetzung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
@@ -43,3 +40,7 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 - R03: Evans 2003 → Differenzierung
 - R05: Sapolsky 2005 → Differenzierung
 - R25: Fleming & Lau 2014 → Differenzierung
+
+- R04: geprüft, Differenzierende Evidenz
+- R21: geprüft, Differenzierende Evidenz
+- R24: geprüft, Differenzierende Evidenz
