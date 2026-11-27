@@ -45,3 +45,9 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | R03 | [Evans 2003](https://doi.org/10.1093/jurban/jtg063) | Raumqualität, Privatsphäre und Kontrolle sozialer Interaktionen als Moderatoren; Review. |
 | R05 | [Sapolsky 2005](https://doi.org/10.1126/science.1106477) | Rang und soziale Organisation beeinflussen Stress und physiologische Funktionen; Review. |
 | R25 | [Fleming & Lau 2014](https://doi.org/10.3389/fnhum.2014.00443) | M: Sensitivität, Bias und Effizienz getrennt messen; methodische Arbeit, keine gesellschaftliche Wirksamkeitsprüfung. |
+
+
+## Weitere geprüfte Quellen
+- R04 [McEwen 1998](https://www.psychiatry.wisc.edu/courses/Nitschke/seminar/mcewen_njm_1998.pdf): N,B: akute adaptive und kumulative schädliche Stresswirkungen unterscheiden. (zugänglicher Text/Abstract).
+- R21 [Scheffer et al. 2009](https://doi.org/10.1038/nature08227): K: Warnsignale kritischer Übergänge, keine allgemeine Vorhersagegarantie. (zugänglicher Text/Abstract).
+- R24 [Flavell 1979](https://www.neurodyspaca.org/IMG/pdf/flavell_-_1979_-_metacognition_and_cognitive_monitoring.pdf): M: Selbstüberwachung und tatsächliche Leistung unterscheiden. (zugänglicher Text/Abstract).
