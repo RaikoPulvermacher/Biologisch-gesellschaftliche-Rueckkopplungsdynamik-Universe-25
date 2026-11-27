@@ -57,3 +57,7 @@ Koniaris R28 motiviert gerichteten Graph G_F(t)=(V_F,E_F), Knoten Rechtsakte, Ka
 
 ## Soziale Hierarchiestruktur
 Williamson et al. (2017) motivieren einen Moderator D_H(t) für Despotismus (z.B. Konzentration agonistischer Interaktionen, operationalisieren). N-dot = f_N(P,C,S,D_H,N,t); S-dot = f_S(P,C,N,D_H,S,t). De Catanzaro (1987) motiviert direkte soziale Pfade unabhängig von testikulären Hormonen. Calhoun (1973), S.85,88, motiviert getrennte Verhaltenszustände und Stress- versus Sexualhormonparameter; keine Gleichsetzung mit menschlicher Geschlechtsidentität. Eigene unkalibrierte Modellstruktur.
+
+
+## Zeitverzögerungen und administrative Teilkosten
+Sterman (2000), Kap.17.4, motiviert eigene verzögerte Modellstruktur X-dot(t)=Φ(X(t),X(t−τ₁),…,X(t−τ_m),t), τ_j≥0. Für zeitverzögerte Systeme reicht die bisherige gewöhnliche Jacobi-Eigenwertprüfung nicht aus. Beispiel skalare negative Rückkopplung x-dot(t)=−k x(t−τ), k>0: Gleichgewicht asymptotisch stabil für 0≤kτ<π/2, darüber Instabilität; kein empirisch geschätztes Gesellschaftsmodell. Moynihan et al. motivieren B als Vektor (B_learning,B_compliance,B_psychological); skalarer Index nur mit normierten Skalen und expliziten Gewichten. Nanda motiviert kulturbezogene Operationalisierung von I; Vaucher motiviert getrennte lokale Rezeptor- und systemische Hormonpfade N. Keine klinische Dosierungsableitung. Quellen: https://mitmgmtfaculty.mit.edu/jsterman/business-dynamics/ ; https://doi.org/10.1093/jopart/muu009 ; https://doi.org/10.1371/journal.pone.0092425 .
