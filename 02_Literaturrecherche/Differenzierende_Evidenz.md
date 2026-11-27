@@ -73,3 +73,8 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 - [Calhoun (1973), Death Squared](https://doi.org/10.1177/00359157730661P202): Original S.85,88: getrennte Verhaltensgruppen; Katecholaminmetabolismus Beautiful Ones ähnlich territorialen Tieren, nicht sozial zurückgezogenen. Keine Sexualhormonmessung berichtet. Autor charakterisiert Untersuchung als Beobachtung und Rekonstruktion, kein balanciertes Experiment.
 - [de Catanzaro (1987)](https://pubmed.ncbi.nlm.nih.gov/3675516/): PubMed-Abstract: Gruppenhaltung vier Tiere; reduzierte Mounts/Intromissionen trotz T-Gabe; Ejakulationsbefunde differenziert. Dublette zum Endokrinologievergleich.
 - [Williamson et al.](https://doi.org/10.1016/j.physbeh.2016.12.038): Originalabstract: keine einfache lineare Rang-Hormon-Beziehung; Despotismus und Paar-/Gruppenhaltung moderieren T und Corticosteron. Dublette E05.
+
+
+## Quellenprüfung: Zeitverzögerungen, Institutionen und Rollen
+- R12 [Nanda 1990](https://search.worldcat.org/title/20091288): Katalog und Buchvorschau: ethnografische Hijra-Rollen; keine vollständige Buchprüfung oder populationsbiologische Kausalprüfung.
+- R20 [Sterman 2000](https://mitmgmtfaculty.mit.edu/jsterman/business-dynamics/): MIT Inhaltsverzeichnis und Originaltext Kap.17.4: verzögerte Korrekturen können unter bestimmten Bedingungen Oszillationen erzeugen; Verzögerung allein nicht hinreichend.
