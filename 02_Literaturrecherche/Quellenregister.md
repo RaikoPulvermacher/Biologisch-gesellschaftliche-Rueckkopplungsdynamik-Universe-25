@@ -4,7 +4,7 @@ Recherchehinweise aus der Konzeptdiskussion; bibliografische Angaben und Befundi
 
 | Quelle | Identifikator | Prüfauftrag |
 |---|---|---|
-| Calhoun (1973), Death Squared | https://doi.org/10.1177/003591577306600202 | Versuchsbedingungen, Verhaltensgruppen, Diskussion zu endokrinen Messungen |
+| Calhoun (1973), Death Squared | https://doi.org/10.1177/00359157730661P202 | Versuchsbedingungen, Verhaltensgruppen, Diskussion zu endokrinen Messungen |
 | Jean-Faucher et al. (1981) | https://doi.org/10.1677/joe.0.0900397 | Dichte, altersabhängige Testosteronwerte |
 | de Catanzaro (1987) | https://pubmed.ncbi.nlm.nih.gov/3675516/ | Gruppenhaltung und Sexualverhalten |
 | Williamson et al. | https://doi.org/10.1016/j.physbeh.2016.12.038 | Hierarchie, Testosteron und Corticosteron |
