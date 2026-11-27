@@ -10,17 +10,12 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | Östrogenrezeptoren und Sozialverhalten | offen | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ · Rezeptorspezifische Effekte | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Korpaisarn und Safer (2019) | offen | https://doi.org/10.1016/j.ecl.2019.01.002 · Entwicklungsbiologie geschlechtlicher Identität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R10 | offen | Meyer (2003), Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations · Minderheitenstress, Übertragbarkeit separat prüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R12 | offen | Nanda (1990), Neither Man nor Woman · Hijra, ethnografischer Kontext | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R13 | offen | Besnier & Alexeyeff (2014), Gender on the Edge · Pazifische Geschlechtervielfalt | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R14 | offen | Vasey & VanderLaan (2010), Avuncular tendencies and the evolution of male androphilia in Samoan fa'afafine · Verwandtenfürsorge; keine Gleichsetzung von Identität und Orientierung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R16 | offen | Moynihan, Herd & Harvey (2015), Administrative burden: Learning, psychological, and compliance costs in citizen-state interactions · institutionelle Belastung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R19 | offen | March & Simon (1958), Organizations · begrenzte Rationalität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R20 | offen | Sterman (2000), Business Dynamics · Feedback und Simulation | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R23 | offen | Holland (1992), Complex adaptive systems · Systemgrundlagen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R26 | offen | Vaucher et al. (2014), Estradiol/GPER-1 and testicular steroidogenesis · lokale hormonelle Regulation | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R27 | offen | Iyer et al. (2017), Pharmacokinetics of testosterone cream applied to scrotal skin · Applikationsort, keine direkte Estradiol-Evidenz | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R28 | offen | Koniaris et al. (2018), Network analysis in the legal domain · tatsächliche Rechtsvernetzung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 
 [Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
 
@@ -41,3 +36,6 @@ Verschoben: R06, R07, R08, R22; R07 Originalvolltext noch offen.
 
 
 Verschoben: R18, R17, R15, R11, R09; jeweilige Prüftiefe in Evidenzmatrizen.
+
+
+Verschoben: R10, R19, R23, R27, R28; Prüftiefe in Matrizen.
