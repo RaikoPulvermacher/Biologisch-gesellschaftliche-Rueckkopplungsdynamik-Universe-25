@@ -81,3 +81,27 @@ $$
 $$
 \tau_j\geq 0
 $$
+
+
+## Verhaltensdimensionen und kulturelle Moderation
+Nakata et al. 2018 motivieren getrennte beobachtbare Verhaltensdimensionen statt einer eindimensionalen Aggressions-Fürsorge-Achse. Vasey & VanderLaan 2010 motivieren getrennte Messung berichteter Verwandtenfürsorge und tatsächlicher Hilfe. Besnier & Alexeyeff 2014 motivieren kulturabhängige Integrationsfunktionen. Korpaisarn & Safer 2019: externe Entstehung von Geschlechtsidentität nicht belegt; Identität nicht aus Sozialverhalten ableiten.
+
+$$
+\mathbf S=(S_{agon},S_{pro},S_{kin})^T
+$$
+
+$$
+\dot{\mathbf S}=\mathbf f_S(P,C,N,D_H,\mathbf S,t)
+$$
+
+Eigener Modellvorschlag, Dimensionen operationalisieren, keine vorgegebenen Vorzeichen.
+
+```mermaid
+flowchart LR
+ N[Neuroendokrine Regulation] --> A[Agonistisches Verhalten]
+ N --> B[Prosoziales Verhalten]
+ C[Kultureller Kontext] --> D[Verwandtenfürsorge]
+ C --> I[Gesellschaftliche Integration]
+```
+
+Pfeile sind Prüfpfade, kein Nachweis einer Kausalwirkung auf jedem Pfad.
