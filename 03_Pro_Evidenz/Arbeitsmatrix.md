@@ -50,3 +50,8 @@ Für jeden Befund erfassen: Population, Stichprobe, Design, Effektgröße, Unsic
 ## Weitere Quellenprüfung
 - R28 [Koniaris et al. 2018](https://doi.org/10.1093/comnet/cnx029): F: EU-Rechtsnetz über mehr als 60 Jahre, zeitliche Topologie und Resilienztests; Abstract via OpenAlex, bibliografisch DBLP.
 - R10 [Meyer 2003](https://doi.org/10.1037/0033-2909.129.5.674): A,R,I: Metaanalysen und Minderheitenstressmodell für LGB-Population, keine direkte Trans-Populationsprüfung; Abstract PubMed.
+
+
+## Quellenprüfung: Zeitverzögerungen, Institutionen und Rollen
+- R16 [Moynihan et al. 2015](https://doi.org/10.1093/jopart/muu009): Verlagsabstract und Originaleinleitung geprüft: Lern-, Erfüllungs-, psychologische Kosten; politische Verteilung von Belastung; Dublette Institutionenvergleich.
+- R26 [Vaucher et al. 2014](https://doi.org/10.1371/journal.pone.0092425): Originalabstract, lokale GPER-1-Regulation der Testosteronproduktion; keine klinische skrotale Estradiolprüfung; Dublette Endokrinologievergleich.
