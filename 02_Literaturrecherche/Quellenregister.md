@@ -11,7 +11,7 @@ Recherchehinweise aus der Konzeptdiskussion; bibliografische Angaben und Befundi
 | Östrogenrezeptoren und Sozialverhalten | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ | Rezeptorspezifische Effekte |
 | Korpaisarn und Safer (2019) | https://doi.org/10.1016/j.ecl.2019.01.002 | Entwicklungsbiologie geschlechtlicher Identität |
 | Zwillingsforschung | https://doi.org/10.1007/s10519-025-10231-3 | Genetische und Umweltbeiträge |
-| Hormonelle Anpassung bei Hausmäusen | https://pubmed.ncbi.nlm.nih.gov/42836921/ | Existenz, Datum, Befunde überprüfen |
+| Hiadlovská et al. (2026) | https://doi.org/10.1007/s10886-026-01768-6 | Abstract verifiziert; soziale endokrine Plastizität; siehe differenzierende Evidenz |
 
 Offene Recherche: Replikationen und Kritik an Calhoun; Humanstudien zu Crowding und sozialem Stress; demografische Transition; institutionelle Interventionen; hawaiianische Māhū aus indigenen und historischen Quellen; Alloparentalität; Führungsmotivation. Suchdatum, Suchstring, Datenbank, Auswahlkriterien und Ausschlussgründe protokollieren.
 
