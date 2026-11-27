@@ -53,3 +53,7 @@ Merton R18 und Bozeman R17 motivieren eine Unterteilung des als Regelbestand ope
 
 ## Rechtsnetz und adaptive Kopplungen
 Koniaris R28 motiviert gerichteten Graph G_F(t)=(V_F,E_F), Knoten Rechtsakte, Kanten dokumentierte Verweise. V_F ist Knotenmenge, nicht Verwaltungsaufwand V. Bei n>1 und ohne Selbstkanten: Dichte ρ_F=|E_F|/[n(n−1)]. Tatsächliche Kanten getrennt von möglichen Kanten. Modellvorschlag B=f_B(F,ρ_F,...), kein belegtes Vorzeichen. March/Simon R19 und Holland R23 motivieren zeitvariable Kopplungen; optional W-dot=Ψ(W,X,t), W als Kopplungsmatrix, keine empirische Schätzung. Meyer R10 motiviert differenzierte soziale Stresskomponenten für A. Iyer R27 verwendet biexponentielle Konzentrationsanpassung C_T(t)=a exp(−bt)+c exp(−dt); Parameter substanz- und applikationsspezifisch, nicht auf Estradiol übertragbar. Keine klinische Dosierungsempfehlung.
+
+
+## Soziale Hierarchiestruktur
+Williamson et al. (2017) motivieren einen Moderator D_H(t) für Despotismus (z.B. Konzentration agonistischer Interaktionen, operationalisieren). N-dot = f_N(P,C,S,D_H,N,t); S-dot = f_S(P,C,N,D_H,S,t). De Catanzaro (1987) motiviert direkte soziale Pfade unabhängig von testikulären Hormonen. Calhoun (1973), S.85,88, motiviert getrennte Verhaltenszustände und Stress- versus Sexualhormonparameter; keine Gleichsetzung mit menschlicher Geschlechtsidentität. Eigene unkalibrierte Modellstruktur.
