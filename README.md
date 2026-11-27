@@ -15,4 +15,6 @@ Untersucht werden Konkurrenz, Ressourcenverteilung, Fortpflanzung, Nachwuchsfür
 - 07_Paper_DE / 08_Paper_EN: Manuskripte
 - 09_Zenodo: Veröffentlichungsvorbereitung
 
-Alle Quellen werden vor der Manuskriptfreigabe anhand der Originalarbeiten geprüft. Keine persönlichen Fallangaben. Keine Lizenzentscheidung vor Freigabe durch den Repository-Inhaber.
+Alle Quellen werden vor der Manuskriptfreigabe anhand der Originalarbeiten geprüft. Keine persönlichen Fallangaben. ## Lizenz
+
+[PORL v1.0](LICENSE.md), Copyright (c) Raiko Pulvermacher. ORCID: [0009-0003-9431-1001](https://orcid.org/0009-0003-9431-1001). Lizenz-DOI: https://doi.org/10.5281/zenodo.18757232
