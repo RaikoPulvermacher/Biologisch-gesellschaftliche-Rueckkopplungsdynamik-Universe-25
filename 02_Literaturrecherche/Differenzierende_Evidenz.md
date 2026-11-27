@@ -35,3 +35,13 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | E04 | siehe Register | The ecology of stress (2012), https://doi.org/10.1111/j.1365-2435.2012.02029.x | Gemischt: Umwelt und Rang beeinflussen Stressachse, stark kontextabhängig. | [Register](../02_Literaturrecherche/Quellenregister.md) |
 
 [Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
+
+
+## Quellenprüfung 28.11.2026
+
+| ID | Quelle | Befund und Prüfstatus |
+|---|---|---|
+| R02 | [Stokols 1972](https://doi.org/10.1037/h0032706) | P und subjektives Crowding unterscheiden; theoretische Arbeit. |
+| R03 | [Evans 2003](https://doi.org/10.1093/jurban/jtg063) | Raumqualität, Privatsphäre und Kontrolle sozialer Interaktionen als Moderatoren; Review. |
+| R05 | [Sapolsky 2005](https://doi.org/10.1126/science.1106477) | Rang und soziale Organisation beeinflussen Stress und physiologische Funktionen; Review. |
+| R25 | [Fleming & Lau 2014](https://doi.org/10.3389/fnhum.2014.00443) | M: Sensitivität, Bias und Effizienz getrennt messen; methodische Arbeit, keine gesellschaftliche Wirksamkeitsprüfung. |
