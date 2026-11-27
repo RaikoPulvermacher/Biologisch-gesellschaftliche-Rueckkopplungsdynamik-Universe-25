@@ -40,3 +40,7 @@ Aktiv nach Nullbefunden, Replikationsproblemen und widersprechenden Humanstudien
 
 ## Weitere Quellenprüfung
 - NEW01 [When will a large complex system be stable? 1985](https://doi.org/10.1016/S0022-5193(85)80081-3): Explizite Gegenbeispiele zu Stabilitätskriterien ohne Zusatzbedingungen; Abstract.
+
+
+## Quellenprüfung: institutionelle und entwicklungsbiologische Mechanismen
+- R15 [Ostrom 1990](https://www.ostrom.indiana.edu/courses-teaching/teaching-tools/ostrom-design/index.html): F,I: robuste selbstorganisierte Institutionen bei Gemeingütern; institutionelle Zusammenfassung, Buchvolltext offen.
