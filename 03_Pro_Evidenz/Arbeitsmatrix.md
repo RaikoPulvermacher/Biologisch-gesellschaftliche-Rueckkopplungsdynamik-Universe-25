@@ -45,3 +45,8 @@ Für jeden Befund erfassen: Population, Stichprobe, Design, Effektgröße, Unsic
 ## Quellenprüfung: institutionelle und entwicklungsbiologische Mechanismen
 - R18 [Merton 1940](https://doi.org/10.2307/2570634): F→B: Zielverschiebung durch Regelbefolgung; theoretischer Originaltext https://www.csun.edu/~snk1966/Robert%20K%20Merton%20-%20Bureaucratic%20Structure%20and%20Personality.pdf; auch Schutzfunktion von Regeln.
 - R11 [Hendricks & Testa 2012](https://doi.org/10.1037/a0029597): R,I,A: Minderheitenstress, erwartete Ablehnung, Resilienz; konzeptioneller Artikel, Abstract und Textauszug.
+
+
+## Weitere Quellenprüfung
+- R28 [Koniaris et al. 2018](https://doi.org/10.1093/comnet/cnx029): F: EU-Rechtsnetz über mehr als 60 Jahre, zeitliche Topologie und Resilienztests; Abstract via OpenAlex, bibliografisch DBLP.
+- R10 [Meyer 2003](https://doi.org/10.1037/0033-2909.129.5.674): A,R,I: Metaanalysen und Minderheitenstressmodell für LGB-Population, keine direkte Trans-Populationsprüfung; Abstract PubMed.
