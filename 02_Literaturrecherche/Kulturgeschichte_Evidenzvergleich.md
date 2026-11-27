@@ -21,3 +21,21 @@ Recherche 28.11.2026; zugängliche Abstracts und Textauszüge geprüft. Pro und 
 
 ## Integration
 R = religiös-kulturelle Normierung (vorläufige Modellvariable), I = gesellschaftliche Integration (vorläufig). R und I messbar operationalisieren, gemeinsam mit F und S betrachten; keine Vorzeichen vorab festlegen. Vergleich vor/nach institutionellen Veränderungen mit Kontrolle für Kolonialherrschaft, Wirtschaft, Epidemien und Quellenverzerrung. Keine Gleichsetzung von Beautiful Ones, Geschlechtsidentität und historischen Ritualrollen. Offene gezielte Recherche: Azteken/Nahua, China, Achämeniden, spezifische islamische Rechts- und Sozialgeschichte, Sparta/Makedonien, Anden/Recuay sowie einzelne indigene Nationen. Keine universelle Aussage über alle nichtabrahamitischen Kulturen durch bisherige Evidenz gedeckt.
+
+## Gezielte Erweiterung: 28.11.2026
+Webrecherche anhand Verlagsabstracts, Hochschulregistern und zugänglichen Textauszügen. Keine vollständige Volltextprüfung.
+| Region / Quelle | Befund und Bezug |
+|---|---|
+| Nahua: Sigal 2007, https://doi.org/10.1215/00141801-2006-038 | Florentiner Kodex: institutionalisierte, zugleich abgewertete geschlechterüberschreitende Rolle. Pro Rollenexistenz, kontra pauschale Akzeptanz. |
+| Nahua: Sigal 2010, https://doi.org/10.1111/j.1468-0424.2010.01610.x | Nichtbinäre rituelle Symbolik, spanische Umdeutung als Sünde. Pro kulturelle Normierung. |
+| Nahua: Sigal 2011, https://www.dukeupress.edu/the-flower-and-the-scorpion | Katholische Normvermittlung, jedoch langsame und uneinheitliche Assimilation. Pro und Differenzierung. |
+| Nahua: koloniale Transmisogynie, https://doi.org/10.1111/1468-0424.12733 | Koloniale Archive 1604–1821; indigene Kategorien und komplexe Geschlechterordnungen trotz binärer Grundstruktur. |
+| China: Sommer 2024, https://cup.columbia.edu/book/the-fox-spirit-the-stone-maiden-and-other-transgender-histories-from-late-imperial-china/9780231214124/ | Gerichtsfälle, Heilberufe, religiöse Rollen, gesellschaftliche Duldung und staatliche Sanktionen. Pro Rollenexistenz; kontra ausschließlich abrahamitische Ursache. Chinesische Übersetzung 2026 ist keine unabhängige Studie. |
+| China: Sommer 2020, https://doi.org/10.1017/9781316340592.012 | Qing-Recht priorisiert konfuzianische Familienrollen; alternative institutionelle Normierungsursache. |
+| China: Laven 2012, https://doi.org/10.1080/02757206.2012.675794 | Europäische Missionare beschrieben chinesische Männlichkeiten und Sexualität mittels eigener moralischer Kategorien. Pro externe Normierung auf Diskursebene. |
+| Persien: Charles & Anagnostou-Laoutides, 2025 als angenommen registriert, https://researchers.mq.edu.au/en/publications/eunuchs-in-achaemenid-persia-the-case-of-bagoas-the-chiliarch/ | Militärische Führungsrollen von Eunuchen im Achämenidenreich plausibel; keine Aussage über freiwillige Identität. Publikationsstatus nachprüfen. |
+| Persien: Encyclopaedia Iranica, https://www.iranicaonline.org/articles/eunuchs/ | Hof- und Verwaltungsfunktionen von Eunuchen; historische Referenz, keine unabhängige Primärstudie. |
+| Mazedonien: O'Sullivan 2024, https://doi.org/10.1017/S0017383523000219 | Überlieferte Zustimmung der Soldaten zu Alexanders Kuss mit Bagoas; alternative Deutung als hellenische Dominanzsymbolik. Keine dritte Geschlechtskategorie nachgewiesen. |
+| Sparta: Sex in Antiquity, Sammelband, https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/SexinAntiquity-Masterson2015.pdf | Zugänglicher Auszug zu Alkmans Chören: rituelle Integration und erotische Symbolik. Nur indirekte Evidenz; Kapitelbibliografie und direkter Nachweis zusätzlicher Geschlechtskategorien offen. |
+## Konsequenz
+Unterscheiden: Rollenexistenz, freiwillige Identität, soziale Anerkennung, Zwang, institutionelle Sanktion und gesellschaftliche Funktion. China liefert einen wichtigen Vergleich für nichtabrahamitische Normierung; religiöse Tradition allein ist kein hinreichender Prädiktor. Keine der Quellen testet eine gemeinsame populationsbiologische Entstehungsursache mit Universe 25. Sparta bleibt eine gezielte Forschungslücke.
