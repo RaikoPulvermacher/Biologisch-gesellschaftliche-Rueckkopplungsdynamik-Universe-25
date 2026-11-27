@@ -10,11 +10,7 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | Östrogenrezeptoren und Sozialverhalten | offen | https://pmc.ncbi.nlm.nih.gov/articles/PMC6204783/ · Rezeptorspezifische Effekte | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Korpaisarn und Safer (2019) | offen | https://doi.org/10.1016/j.ecl.2019.01.002 · Entwicklungsbiologie geschlechtlicher Identität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | Hormonelle Anpassung bei Hausmäusen | offen | https://pubmed.ncbi.nlm.nih.gov/42836921/ · Existenz, Datum, Befunde überprüfen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R01 | offen | Freedman (1975), Crowding and Behavior · Kontra einfache Dichtehypothese beim Menschen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R02 | offen | Stokols (1972), On the distinction between density and crowding · Moderatoren und Begriffsdefinition | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R03 | offen | Evans (2003), The built environment and mental health · Umwelt und Stress | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R04 | offen | McEwen (1998), Protective and damaging effects of stress mediators · Allostase und Belastung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R05 | offen | Sapolsky (2005), The influence of social hierarchy on primate health · Rang und Kontext | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R06 | offen | Wingfield et al. (1990), The challenge hypothesis · Hormon-Verhaltens-Feedback | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R07 | offen | Oliveira (2009), Social behavior in context: hormonal modulation of behavioral plasticity · soziale hormonelle Plastizität | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R08 | offen | Hines (2011), Gender development and the human brain · Entwicklungsbiologische Alternativen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
@@ -34,9 +30,16 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 | R22 | offen | May (1972), Will a large complex system be stable? · Stabilität, Modellannahmen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R23 | offen | Holland (1992), Complex adaptive systems · Systemgrundlagen | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R24 | offen | Flavell (1979), Metacognition and cognitive monitoring · individuelle Metakognition | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
-| R25 | offen | Fleming & Lau (2014), How to measure metacognition · Operationalisierung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R26 | offen | Vaucher et al. (2014), Estradiol/GPER-1 and testicular steroidogenesis · lokale hormonelle Regulation | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R27 | offen | Iyer et al. (2017), Pharmacokinetics of testosterone cream applied to scrotal skin · Applikationsort, keine direkte Estradiol-Evidenz | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 | R28 | offen | Koniaris et al. (2018), Network analysis in the legal domain · tatsächliche Rechtsvernetzung | Recherchekandidat; keine neue Prüfung | [Register](../02_Literaturrecherche/Quellenregister.md) |
 
 [Pro](../03_Pro_Evidenz/Arbeitsmatrix.md) · [Kontra](../04_Kontra_Evidenz/Arbeitsmatrix.md) · [Differenzierung](../02_Literaturrecherche/Differenzierende_Evidenz.md) · [Offen](../02_Literaturrecherche/Offene_Quellenpruefung.md)
+
+
+## Geprüft und verschoben (28.11.2026)
+- R01: Freedman 1975 → Kontra
+- R02: Stokols 1972 → Differenzierung
+- R03: Evans 2003 → Differenzierung
+- R05: Sapolsky 2005 → Differenzierung
+- R25: Fleming & Lau 2014 → Differenzierung
