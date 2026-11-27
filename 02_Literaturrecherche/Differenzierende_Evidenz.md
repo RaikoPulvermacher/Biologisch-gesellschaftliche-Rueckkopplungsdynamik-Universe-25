@@ -67,3 +67,9 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 - R19 [March & Simon 1958](https://ssrn.com/abstract=1496194): F,M: begrenzte Rationalität, Routinen und Anpassung; bibliografische Zusammenfassung, Buchvolltext offen.
 - R23 [Holland 1992](https://doi.org/10.7551/MITPRESS/1090.001.0001): Methodik adaptiver Systeme: konkret verifiziertes Buch Adaptation in Natural and Artificial Systems, nicht identisch mit dem ungenauen ursprünglichen Titel; Verlagsbeschreibung, Buchvolltext offen.
 - R27 [Iyer et al. 2017](https://doi.org/10.1111/andr.12357): N: randomisierte Crossover-Pharmakokinetik von Testosteroncreme, 16h Messung, Peak 1.9–2.8h; Abstract und Methodik; keine Übertragung der Parameter auf Estradiol.
+
+
+## Originalquellenprüfung: Population und Hierarchie
+- [Calhoun (1973), Death Squared](https://doi.org/10.1177/00359157730661P202): Original S.85,88: getrennte Verhaltensgruppen; Katecholaminmetabolismus Beautiful Ones ähnlich territorialen Tieren, nicht sozial zurückgezogenen. Keine Sexualhormonmessung berichtet. Autor charakterisiert Untersuchung als Beobachtung und Rekonstruktion, kein balanciertes Experiment.
+- [de Catanzaro (1987)](https://pubmed.ncbi.nlm.nih.gov/3675516/): PubMed-Abstract: Gruppenhaltung vier Tiere; reduzierte Mounts/Intromissionen trotz T-Gabe; Ejakulationsbefunde differenziert. Dublette zum Endokrinologievergleich.
+- [Williamson et al.](https://doi.org/10.1016/j.physbeh.2016.12.038): Originalabstract: keine einfache lineare Rang-Hormon-Beziehung; Despotismus und Paar-/Gruppenhaltung moderieren T und Corticosteron. Dublette E05.
