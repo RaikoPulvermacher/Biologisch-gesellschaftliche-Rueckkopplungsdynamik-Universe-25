@@ -40,3 +40,8 @@ Für jeden Befund erfassen: Population, Stichprobe, Design, Effektgröße, Unsic
 ## Weitere Quellenprüfung
 - R06 [Wingfield et al. 1990](https://doi.org/10.1086/285134): N↔S: zeitliche Androgenvariation, soziale Reize und Brutpflege bei Vögeln; Abstract.
 - R07 [Oliveira 2009](https://doi.org/10.1093/icb/icp055): N↔S: hormonelle Verhaltensplastizität; bibliografischer Datensatz, ergänzt durch Oliveira 2014 https://pmc.ncbi.nlm.nih.gov/articles/PMC4105629/; ursprünglicher Volltext offen.
+
+
+## Quellenprüfung: institutionelle und entwicklungsbiologische Mechanismen
+- R18 [Merton 1940](https://doi.org/10.2307/2570634): F→B: Zielverschiebung durch Regelbefolgung; theoretischer Originaltext https://www.csun.edu/~snk1966/Robert%20K%20Merton%20-%20Bureaucratic%20Structure%20and%20Personality.pdf; auch Schutzfunktion von Regeln.
+- R11 [Hendricks & Testa 2012](https://doi.org/10.1037/a0029597): R,I,A: Minderheitenstress, erwartete Ablehnung, Resilienz; konzeptioneller Artikel, Abstract und Textauszug.
