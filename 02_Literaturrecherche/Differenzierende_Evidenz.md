@@ -78,3 +78,8 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 ## Quellenprüfung: Zeitverzögerungen, Institutionen und Rollen
 - R12 [Nanda 1990](https://search.worldcat.org/title/20091288): Katalog und Buchvorschau: ethnografische Hijra-Rollen; keine vollständige Buchprüfung oder populationsbiologische Kausalprüfung.
 - R20 [Sterman 2000](https://mitmgmtfaculty.mit.edu/jsterman/business-dynamics/): MIT Inhaltsverzeichnis und Originaltext Kap.17.4: verzögerte Korrekturen können unter bestimmten Bedingungen Oszillationen erzeugen; Verzögerung allein nicht hinreichend.
+
+
+## Letzte Quellenrunde
+- [Nakata et al. 2018](https://doi.org/10.3389/fnbeh.2018.00245): Originalresultate: ERβ-Knockout reduzierte agonistisches Verhalten, prosoziales Verhalten ohne signifikanten Unterschied. Keine Gleichsetzung mit Estradiolgabe.
+- [Besnier & Alexeyeff 2014](https://doi.org/10.21313/hawaii/9780824838829.003.0001): Einleitungsabstract und Inhaltsverzeichnis: kulturelle Rollen zwischen Macht und Marginalisierung; Volltext offen.
