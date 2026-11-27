@@ -29,3 +29,10 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 - Freiwilliger Rückzug ist nicht automatisch eine Störung; mangelndes Machtstreben garantiert keine Führungskompetenz.
 
 Aktiv nach Nullbefunden, Replikationsproblemen und widersprechenden Humanstudien suchen. Gleiche Qualitätsmaßstäbe wie für unterstützende Befunde.
+
+
+## Quellenprüfung 28.11.2026
+
+| ID | Quelle | Befund und Prüfstatus |
+|---|---|---|
+| R01 | [Freedman 1975](https://www.ncbi.nlm.nih.gov/nlmcatalog/100980986) | P→S: hohe Dichte nicht generell schädlich; Katalogzusammenfassung, kein Volltext. |
