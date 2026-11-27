@@ -51,3 +51,8 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 - R04 [McEwen 1998](https://www.psychiatry.wisc.edu/courses/Nitschke/seminar/mcewen_njm_1998.pdf): N,B: akute adaptive und kumulative schädliche Stresswirkungen unterscheiden. (zugänglicher Text/Abstract).
 - R21 [Scheffer et al. 2009](https://doi.org/10.1038/nature08227): K: Warnsignale kritischer Übergänge, keine allgemeine Vorhersagegarantie. (zugänglicher Text/Abstract).
 - R24 [Flavell 1979](https://www.neurodyspaca.org/IMG/pdf/flavell_-_1979_-_metacognition_and_cognitive_monitoring.pdf): M: Selbstüberwachung und tatsächliche Leistung unterscheiden. (zugänglicher Text/Abstract).
+
+
+## Weitere Quellenprüfung
+- R08 [Hines 2011](https://doi.org/10.1146/annurev-neuro-061010-113654): Entwicklungszeitfenster, Hormone, Gene und soziale Erfahrung; Reviewabstract; kein Dichtenachweis.
+- R22 [May 1972](https://doi.org/10.1038/238413a0): Stabilität zufällig gekoppelter Systeme nahe Gleichgewicht; Originaltextauszug.
