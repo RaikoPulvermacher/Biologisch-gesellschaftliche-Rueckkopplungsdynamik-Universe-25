@@ -36,3 +36,7 @@ Aktiv nach Nullbefunden, Replikationsproblemen und widersprechenden Humanstudien
 | ID | Quelle | Befund und Prüfstatus |
 |---|---|---|
 | R01 | [Freedman 1975](https://www.ncbi.nlm.nih.gov/nlmcatalog/100980986) | P→S: hohe Dichte nicht generell schädlich; Katalogzusammenfassung, kein Volltext. |
+
+
+## Weitere Quellenprüfung
+- NEW01 [When will a large complex system be stable? 1985](https://doi.org/10.1016/S0022-5193(85)80081-3): Explizite Gegenbeispiele zu Stabilitätskriterien ohne Zusatzbedingungen; Abstract.
