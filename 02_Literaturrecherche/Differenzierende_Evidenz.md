@@ -61,3 +61,9 @@ Zuordnung anhand der bereits dokumentierten Befunde, keine erneute externe Quell
 ## Quellenprüfung: institutionelle und entwicklungsbiologische Mechanismen
 - R17 [Bozeman 1993](https://doi.org/10.1093/oxfordjournals.jpart.a037171): F,V,B: ursprünglich dysfunktionale versus später dysfunktional gewordene Regeln; Formalisierung neutral; Verlagsabstract.
 - R09 [Ristori et al. 2020](https://doi.org/10.3390/ijms21062123): N: genetische, hormonelle und Umweltfaktoren der Entwicklung; Reviewabstract, kein Dichtenachweis.
+
+
+## Weitere Quellenprüfung
+- R19 [March & Simon 1958](https://ssrn.com/abstract=1496194): F,M: begrenzte Rationalität, Routinen und Anpassung; bibliografische Zusammenfassung, Buchvolltext offen.
+- R23 [Holland 1992](https://doi.org/10.7551/MITPRESS/1090.001.0001): Methodik adaptiver Systeme: konkret verifiziertes Buch Adaptation in Natural and Artificial Systems, nicht identisch mit dem ungenauen ursprünglichen Titel; Verlagsbeschreibung, Buchvolltext offen.
+- R27 [Iyer et al. 2017](https://doi.org/10.1111/andr.12357): N: randomisierte Crossover-Pharmakokinetik von Testosteroncreme, 16h Messung, Peak 1.9–2.8h; Abstract und Methodik; keine Übertragung der Parameter auf Estradiol.
