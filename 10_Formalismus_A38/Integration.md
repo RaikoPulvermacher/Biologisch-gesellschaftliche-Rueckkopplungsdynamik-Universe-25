@@ -1,4 +1,4 @@
 # Formalismus A38: institutionelle Ebene
-Grundlage: Forschungsdokumentation „Vom Verwaltungsmonster zur Weltkriegsprognose 2044“, 31.10.2026, bereitgestellte PDF. DOI vom Autor noch nachzureichen.
+Grundlage: Forschungsdokumentation „Vom Verwaltungsmonster zur Weltkriegsprognose 2044“, 31.10.2026, bereitgestellte PDF. DOI (vom Autor angegeben): [10.5281/zenodo.23840784](https://doi.org/10.5281/zenodo.23840784).
 
 Die Arbeit beschreibt die Schleife Problem → Regelung → Aufwand → Reibung → Problem sowie gekoppelte Verwaltungs-, Hürden- und Krisenvariablen. Der Nachtrag modelliert Regelbestand als F(t+1)=F(t)+H(t+1)-D(t+1). Diese Mechanismushypothese wird als institutionelles Teilmodell übernommen. Die dokumentierten Schnittjahre 2043,77 und 2052,01 sind modellabhängige Ergebnisse, keine validierten Kriegsschwellen. Die historische Rate wurde frei gewählt. Originaldaten und Kausalität sind gesondert zu prüfen. Die ältere Arbeit bleibt eigenständig.
